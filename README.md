@@ -1,91 +1,107 @@
 
-<!-- ================= HEADER ================= -->
+<!-- ===================================================== -->
+<!--                    DANNY LUKMAN                       -->
+<!--              DEVELOPER • MARKETER • BUILDER           -->
+<!-- ===================================================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:2563EB&height=220&section=header&text=DANNY%20LUKMAN&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Developer%20%7C%20Marketer%20%7C%20Entrepreneur&descAlignY=58&descSize=17" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:020617,45:172554,100:2563EB&text=DANNY%20LUKMAN&fontSize=58&fontColor=FFFFFF&fontAlignY=45&desc=DEVELOPER%20%7C%20MARKETER%20%7C%20ENTREPRENEUR&descSize=16&descAlignY=65&animation=fadeIn" />
 
-<h3>
-  Building ideas into real-world solutions.
-</h3>
+<br/>
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=600&lines=Full-Stack+Development;Digital+Marketing+%26+E-Commerce;Business+%26+Entrepreneurship;AI+%26+Emerging+Technology" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=700&lines=Building+Digital+Products.;Exploring+Technology+%26+AI.;Connecting+Code+with+Business.;Turning+Ideas+into+Opportunities." />
+
+<br/>
 
 <p>
-  <img src="https://img.shields.io/badge/Location-Indonesia-2563EB?style=for-the-badge&logo=googlemaps&logoColor=white" />
-  <img src="https://img.shields.io/badge/Focus-Technology%20%26%20Business-0F766E?style=for-the-badge" />
+  <a href="https://github.com/danny221004">
+    <img src="https://img.shields.io/badge/GitHub-danny221004-111827?style=flat-square&logo=github&logoColor=white" />
+  </a>
+  <img src="https://img.shields.io/badge/Location-Indonesia-1D4ED8?style=flat-square&logo=googlemaps&logoColor=white" />
+  <img src="https://img.shields.io/badge/Focus-Tech%20%26%20Business-0F766E?style=flat-square" />
 </p>
 
 </div>
 
+<br/>
+
+<!-- ================= ABOUT ================= -->
+
+## ABOUT ME
+
+<img align="right" width="34%" src="https://github-readme-stats.vercel.app/api?username=danny221004&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=60A5FA&text_color=C9D1D9&rank_icon=github" />
+
+I'm **Danny Lukman**, an Informatics Engineering student interested in the intersection of technology, marketing, and business.
+
+I enjoy building software, exploring digital opportunities, and understanding how technology can solve real-world problems.
+
+- Full-Stack Web Development
+- Digital & Marketplace Marketing
+- Business & Entrepreneurship
+- Artificial Intelligence & Innovation
+- Software Engineering & Product Development
+
+<br clear="right"/>
+
+> **My vision:** Combine technology and business to create products that deliver real value.
+
 ---
 
-<!-- ================= ABOUT ME ================= -->
+<!-- ================= EXPERTISE ================= -->
 
-## 👋 About Me
-
-Hi! I'm **Danny Lukman**, an Informatics Engineering student who is passionate about technology, digital marketing, and entrepreneurship.
-
-I enjoy combining technical skills with business strategies to build useful digital products and explore new opportunities.
-
-- 💻 Interested in Full-Stack Development
-- 📈 Exploring Digital Marketing and Marketplace Growth
-- 🚀 Passionate about Business and Entrepreneurship
-- 🤖 Exploring Artificial Intelligence and Emerging Technologies
-- 🌱 Always learning, experimenting, and building new things
-
-> My goal is to build technology-driven businesses and turn ideas into meaningful products.
-
----
-
-<!-- ================= WHAT I DO ================= -->
-
-## 🚀 What I Do
+## WHAT I EXPLORE
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 💻 Development
+### 01 / DEVELOPMENT
 
-- Full-Stack Web Development
+Building digital products and software solutions.
+
+- Web Development
 - Backend & API Development
-- Database Management
+- Database Design
 - Software Engineering
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 📈 Marketing & Business
+### 02 / DIGITAL MARKETING
+
+Exploring online growth and digital commerce.
 
 - Marketplace Marketing
-- Digital Marketing
-- E-Commerce Strategy
-- Business Development
+- E-Commerce
+- SEO & Digital Strategy
+- Audience Growth
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🤖 AI & Technology
+### 03 / AI & TECHNOLOGY
+
+Exploring emerging technologies and innovation.
 
 - Artificial Intelligence
 - AI-Powered Applications
-- Technology Exploration
-- Digital Innovation
+- Automation
+- Creative Technology
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 💼 Entrepreneurship
+### 04 / ENTREPRENEURSHIP
+
+Turning ideas into business opportunities.
 
 - Startup Development
-- Business Ideas
-- Product Development
-- Growth & Innovation
+- Product Strategy
+- Business Development
+- Innovation & Growth
 
 </td>
 </tr>
@@ -95,64 +111,102 @@ I enjoy combining technical skills with business strategies to build useful digi
 
 <!-- ================= TECH STACK ================= -->
 
-## 🛠️ Tech Stack & Tools
+## TECHNOLOGY & TOOLS
 
-### Programming Languages
+<p><b>Languages</b></p>
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,php,js,html,css" />
+<img src="https://skillicons.dev/icons?i=java,php,js,html,css&theme=dark" />
 </p>
 
-### Frameworks & Database
+<p><b>Frameworks & Database</b></p>
 
 <p>
-<img src="https://skillicons.dev/icons?i=laravel,mysql" />
+<img src="https://skillicons.dev/icons?i=laravel,mysql&theme=dark" />
 </p>
 
-### Development Tools
+<p><b>Tools & Environment</b></p>
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea&theme=dark" />
 </p>
 
 ---
 
 <!-- ================= PROJECTS ================= -->
 
-## 📂 Featured Projects
+## SELECTED PROJECTS
 
-Here are some projects and ideas I'm working on:
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 🏠 Kos Management System
-A software project for managing boarding house operations, tenants, rooms, and rental data.
+### KOS MANAGEMENT SYSTEM
 
-**Focus:** Java, MySQL, Database Management, Software Engineering.
+A desktop application concept for managing boarding house operations, tenant information, rooms, and rental records.
 
-### 📰 Ruang Jejak
-A digital news portal focused on publishing informative content and building an online audience.
+**Stack**
 
-**Focus:** Laravel, Web Development, SEO, Digital Content.
+Java · MySQL · JDBC
 
-### 🤖 AI Animation Project
-Exploring AI-powered animation and storytelling for social media and YouTube.
+</td>
+<td width="50%" valign="top">
 
-**Focus:** Artificial Intelligence, Creative Technology, Digital Content.
+### RUANG JEJAK
+
+A digital news portal project focused on publishing informative content and growing an online audience.
+
+**Stack**
+
+Laravel · PHP · SEO
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### AI ANIMATION
+
+Exploring AI-assisted animation and storytelling for short-form video platforms.
+
+**Focus**
+
+AI · Animation · Digital Content
+
+</td>
+<td width="50%" valign="top">
+
+### FUTURE PROJECTS
+
+Continuously exploring software products, digital business opportunities, and innovative technology.
+
+**Focus**
+
+Product Development · Business · Innovation
+
+</td>
+</tr>
+</table>
 
 ---
 
-<!-- ================= GITHUB STATS ================= -->
+<!-- ================= GITHUB ANALYTICS ================= -->
 
-## 📊 GitHub Statistics
+## GITHUB ANALYTICS
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=danny221004&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<a href="https://github.com/danny221004">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=danny221004&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=60A5FA&text_color=C9D1D9&rank_icon=github" />
+</a>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=danny221004&layout=compact&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/danny221004">
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=danny221004&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9" />
+</a>
 
-<br/>
+<br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=danny221004&theme=tokyonight&hide_border=true" width="70%" />
+<img width="75%" src="https://streak-stats.demolab.com?user=danny221004&hide_border=true&background=0D1117&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" />
 
 </div>
 
@@ -160,11 +214,11 @@ Exploring AI-powered animation and storytelling for social media and YouTube.
 
 <!-- ================= CONTRIBUTIONS ================= -->
 
-## 🐍 Contribution Activity
+## CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/danny221004/danny221004/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
+<img width="100%" src="https://raw.githubusercontent.com/danny221004/danny221004/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
 
 </div>
 
@@ -172,28 +226,28 @@ Exploring AI-powered animation and storytelling for social media and YouTube.
 
 <!-- ================= CONNECT ================= -->
 
-## 🌐 Connect With Me
+## LET'S CONNECT
 
 <div align="center">
 
 <a href="https://github.com/danny221004">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<a href="https://www.linkedin.com/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<a href="https://www.linkedin.com/in/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 </div>
 
----
+<br/>
 
 <div align="center">
 
-### 💡 Learn. Build. Innovate. Grow.
+### BUILD • LEARN • INNOVATE • GROW
 
-*Turning technology into opportunities.*
+*Technology creates possibilities. Business turns possibilities into value.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:1D4ED8,100:0F172A&height=100&section=footer" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,55:172554,100:020617&height=120&section=footer" />
 
 </div>
